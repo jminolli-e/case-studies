@@ -4,7 +4,7 @@ Las auditorías de seguridad permiten revisar las condiciones de distintos secto
 
 Antes, las respuestas del formulario se copiaban a un Excel. Se preparaban cuadros y gráficos, se pegaban capturas en un correo y se adjuntaba también la planilla. Para revisar las respuestas había que abrir ese Excel con los datos en bruto, ensanchar columnas para leer las preguntas y filtrar manualmente sector por sector. Las respuestas no estaban agrupadas para facilitar esa consulta y abrir la planilla desde un celular resultaba incómodo.
 
-Desarrollé un proceso en **Python** que valida la información y genera automáticamente un **reporte interactivo con HTML y CSS**. El reporte reúne más información que las capturas anteriores, pero la organiza con menos elementos para que se pueda interpretar más rápido. Tiene un diseño adaptable para consultarlo desde una computadora o un celular, aunque todavía hay detalles de visualización por mejorar.
+Desarrollé un proceso en **Python** conectado directamente con **Forms**, que valida las respuestas, las incorpora a una base local **SQLite** y genera automáticamente un **reporte interactivo con HTML y CSS** para cada auditoría. La base conserva las distintas auditorías y el contexto de cada edición. El reporte reúne más información que las capturas anteriores, pero la organiza con menos elementos para que se pueda interpretar más rápido. Tiene un diseño adaptable para consultarlo desde una computadora o un celular, aunque todavía hay detalles de visualización por mejorar.
 
 > Este caso describe un proyecto realizado en un entorno corporativo. Las imágenes y cifras son ilustrativas; no se incluyen datos ni resultados reales.
 
@@ -28,15 +28,14 @@ El proceso también genera un **PNG para dar un pantallazo rápido en el correo*
 
 ```mermaid
 flowchart LR
-    A["Formulario"] -->|"Copia de respuestas"| B["Excel de la edición"]
-    B --> C["Validación y normalización"]
+    A["Forms"] -->|"Conexión directa: respuestas"| C["Validación y normalización"]
     C --> D[("SQLite: edición y contexto")]
     D --> E["Cálculo de indicadores"]
     E --> F["Reporte HTML"]
     E --> G["PNG para el correo"]
 ```
 
-La copia de las respuestas desde el formulario al Excel sigue siendo manual. A partir de ese archivo, el proceso valida y normaliza los datos, guarda la edición en SQLite y genera ambas salidas. También permite regenerar los reportes de una edición ya cargada.
+El proceso obtiene las respuestas mediante una conexión directa con Forms, valida y normaliza los datos, guarda la edición en SQLite y genera ambas salidas. El circuito actual no requiere copiar manualmente las respuestas a Excel. También permite regenerar los reportes de una edición ya cargada.
 
 El circuito contempla dos tipos de auditoría: una por unidades organizativas y otra por equipos. Comparten el proceso general, pero tienen universos, cuestionarios y validaciones propios.
 
@@ -53,7 +52,7 @@ El circuito contempla dos tipos de auditoría: una por unidades organizativas y 
 | Herramienta | Uso |
 |---|---|
 | Python | Validaciones, cálculos y generación de los reportes. |
-| OpenPyXL | Lectura de los archivos Excel. |
+| OpenPyXL | Lectura de archivos Excel en el circuito anterior. |
 | SQLite y SQL | Almacenamiento y consulta de las ediciones. |
 | HTML, CSS y JavaScript | Presentación e interacción del reporte. |
 | Pillow | Generación del PNG para el correo. |
