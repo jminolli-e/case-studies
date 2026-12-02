@@ -1,0 +1,44 @@
+/* Presentation approved in the standalone portfolio draft. */
+.projects-section .section-heading{display:block;margin-bottom:35px}
+.projects-section .section-heading>p{max-width:79ch;font-size:15px;line-height:1.7;margin:16px 0 0}
+.project-group{background:#dce8f3;border:1px solid #ccdce9;border-radius:20px;padding:34px;box-shadow:0 16px 40px -32px #18344f55}
+.project-group+.project-group{margin-top:30px}
+.group-heading{font:500 clamp(24px,3vw,29px)/1.25 var(--serif);margin:0 0 12px;letter-spacing:-.03em;color:var(--ink)}
+.group-subtitle{font:400 16px/1.7 var(--sans);color:var(--muted);max-width:79ch;margin:0 0 28px}
+.case-list{display:grid;gap:17px}
+.case-card{background:#fff;border:1px solid #d5e0e9;border-radius:12px;min-width:0}
+.case-card:focus-within{border-color:#8daecc}
+.case-card.is-open{border-color:#abc3d8;box-shadow:0 7px 25px -20px #18344f50}
+.case-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:26px;padding:27px 26px}
+.case-title{display:flex;align-items:center;flex-wrap:wrap;gap:9px 12px;margin:0 0 10px}
+.case-title h4{font:500 21px/1.35 var(--serif);letter-spacing:-.025em;margin:0;color:var(--ink)}
+.case-card .badge{margin:0;padding:5px 9px;border-radius:5px;text-transform:none;letter-spacing:0;font:600 11px/1.3 var(--sans);color:#245683;background:#dfedf8}
+.case-description{font-size:15px;line-height:1.7;color:var(--muted);margin:0;max-width:76ch}
+.case-card .tags{margin-top:16px;gap:7px}
+.case-card .tags span,#herramientas .tags span{font:500 12px/1.4 var(--sans);padding:5px 10px;border-radius:999px;color:#2d6e9c;background:#e7f2fc}
+.case-controls{display:flex;align-items:center;gap:13px}
+.case-link{display:inline-flex;align-items:center;justify-content:center;min-height:41px;padding:10px 17px;border-radius:999px;border:1px solid #d8e6f0;background:#fff;color:#18344f;text-decoration:none;white-space:nowrap;font:500 13px/1.4 var(--sans);transition:background .2s,border-color .2s,transform .2s}
+.case-link:hover{background:#e7eff6;border-color:#a7bfd3;transform:translateY(-1px)}
+.case-link.primary{background:#142630;color:white;border-color:#142630;font-weight:700}
+.case-link.primary:hover{background:#245683;border-color:#245683}
+.expand-button{display:grid;place-items:center;flex:none;width:42px;height:42px;border:1px solid #cbd9e5;border-radius:50%;background:#fff;color:#245683;cursor:pointer;position:relative;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+.expand-button::before,.expand-button::after{content:'';position:absolute;width:13px;height:2px;border-radius:1px;background:currentColor;transition:transform .3s,opacity .2s}
+.expand-button::after{transform:rotate(90deg)}
+.expand-button:hover{border-color:#245683;background:#e7eff6}
+.expand-button[aria-expanded="true"]{background:#245683;border-color:#245683;color:white;transform:rotate(180deg)}
+.expand-button[aria-expanded="true"]::after{transform:rotate(0);opacity:0}
+button:focus-visible{outline:3px solid #245683;outline-offset:4px}
+.case-panel[hidden]{display:none}
+.case-panel{overflow:hidden}
+.case-inner{border-top:1px solid #d5e2ed;padding:23px 26px 26px}
+.case-inner>p{font-size:15px;color:var(--muted);line-height:1.8;margin:0 0 14px;max-width:85ch}
+.case-inner>p:last-child{margin-bottom:0}
+.case-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.context-note{font-size:13px;line-height:1.75;color:var(--muted);margin:22px 0 0;max-width:96ch}
+.privacy-note{font-size:13px;color:var(--muted);margin:26px 0 0}
+.case-inner>.implementation-note{font-size:13px;margin:18px 0 0;color:var(--muted)}
+.hero-lead{font-family:var(--serif);font-weight:400}
+.row h3{font-weight:400}
+@media(max-width:900px){.project-group{padding:26px}.case-head{gap:18px;padding:24px}.case-title h4{font-size:20px}.case-controls{gap:10px}.case-inner{padding:22px 24px 24px}}
+@media(max-width:700px){.project-group{padding:22px 17px;border-radius:15px}.group-subtitle{font-size:15px;margin-bottom:23px}.case-head{grid-template-columns:minmax(0,1fr);gap:20px;padding:22px 18px}.case-controls{justify-content:flex-end}.case-title h4{font-size:20px}.case-description{font-size:14px}.case-inner{padding:21px 18px 23px}.case-inner>p{font-size:14px}.case-card .tags{gap:6px}.case-card .tags span,#herramientas .tags span{font-size:11px;padding:5px 8px}.case-link{font-size:12px;padding:10px 14px}.case-list{gap:15px}}
+@media(prefers-reduced-motion:reduce){.expand-button,.case-card,.case-link{transition:none}}
