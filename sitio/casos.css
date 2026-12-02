@@ -1,10 +1,10 @@
 /* Presentation approved in the standalone portfolio draft. */
 .projects-section .section-heading{display:block;margin-bottom:35px}
-.projects-section .section-heading>p{max-width:79ch;font-size:15px;line-height:1.7;margin:16px 0 0}
+.projects-section .section-heading>p{max-width:none;font-size:15px;line-height:1.7;margin:16px 0 0}
 .project-group{background:#dce8f3;border:1px solid #ccdce9;border-radius:20px;padding:34px;box-shadow:0 16px 40px -32px #18344f55}
 .project-group+.project-group{margin-top:30px}
 .group-heading{font:500 clamp(24px,3vw,29px)/1.25 var(--serif);margin:0 0 12px;letter-spacing:-.03em;color:var(--ink)}
-.group-subtitle{font:400 16px/1.7 var(--sans);color:var(--muted);max-width:79ch;margin:0 0 28px}
+.group-subtitle{font:400 16px/1.7 var(--sans);color:var(--muted);max-width:none;margin:0 0 28px}
 .case-list{display:grid;gap:17px}
 .case-card{background:#fff;border:1px solid #d5e0e9;border-radius:12px;min-width:0}
 .case-card:focus-within{border-color:#8daecc}
@@ -31,13 +31,13 @@ button:focus-visible{outline:3px solid #245683;outline-offset:4px}
 .case-panel[hidden]{display:none}
 .case-panel{overflow:hidden}
 .case-inner{border-top:1px solid #d5e2ed;padding:23px 26px 26px}
-.case-inner>p{font-size:15px;color:var(--muted);line-height:1.8;margin:0 0 14px;max-width:85ch}
+.case-inner>p{font-size:15px;color:var(--muted);line-height:1.8;margin:0 0 14px;max-width:none}
 .case-inner>p:last-child{margin-bottom:0}
 .case-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.context-note{font-size:13px;line-height:1.75;color:var(--muted);margin:22px 0 0;max-width:96ch}
+.context-note{font-size:13px;line-height:1.75;color:var(--muted);margin:22px 0 0;max-width:none}
 .privacy-note{font-size:13px;color:var(--muted);margin:26px 0 0}
 .case-inner>.implementation-note{font-size:13px;margin:18px 0 0;color:var(--muted)}
-#reporte-panel .case-inner>p{max-width:70ch;line-height:1.85;margin-bottom:21px}
+#reporte-panel .case-inner>p{max-width:none;line-height:1.85;margin-bottom:21px}
 #reporte-panel strong{font-weight:600;color:var(--ink)}
 #reporte-panel .case-actions{margin-top:25px}
 .hero-lead{font-family:var(--serif);font-weight:400}
