@@ -38,7 +38,7 @@ button:focus-visible{outline:3px solid #245683;outline-offset:4px}
 .privacy-note{font-size:13px;color:var(--muted);margin:26px 0 0}
 .case-inner>.implementation-note{font-size:13px;margin:18px 0 0;color:var(--muted)}
 #reporte-panel .case-inner>p{max-width:none;line-height:1.85;margin-bottom:21px}
-#reporte-panel strong{font-weight:600;color:var(--ink)}
+.case-panel strong{font-weight:600;color:var(--ink)}
 #reporte-panel .case-actions{margin-top:25px}
 .hero-lead{font-family:var(--serif);font-weight:400}
 .row h3{font-weight:400}
