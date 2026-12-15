@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - "sitio/**"
+      - "auditorias/assets/*.html"
       - "capacitaciones/actualizacion/demo/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -35,6 +36,8 @@ jobs:
           cp index.html _site/
           mkdir -p _site/sitio
           cp -R sitio/. _site/sitio/
+          mkdir -p _site/auditorias/assets
+          cp auditorias/assets/*.html _site/auditorias/assets/
           cp capacitaciones/actualizacion/demo/*.{html,css,js,ttf,txt} _site/capacitaciones/actualizacion/demo/
           touch _site/.nojekyll
 
